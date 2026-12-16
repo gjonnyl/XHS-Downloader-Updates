@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "build": 100,
+  "force_update": false,
+  "changelog": "更新服务基线。暂未发布比 Build 100 更新的安装包。",
+  "download_url": "https://github.com/gjonnyl/XHS-Downloader-Updates/releases/latest"
+}
