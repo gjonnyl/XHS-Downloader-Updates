@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "build": 104,
+  "version": "1.0.5",
+  "build": 105,
   "force_update": false,
   "changelog": "iOS 版本更新。下载与安装方式见发行页。",
-  "download_url": "https://github.com/gjonnyl/XHS-Downloader-Updates/releases/tag/ios-v1.0.4"
+  "download_url": "https://github.com/gjonnyl/XHS-Downloader-Updates/releases/tag/ios-v1.0.5"
 }
